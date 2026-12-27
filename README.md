@@ -7,6 +7,7 @@ An Excel-based data analysis project that explores internship listings, stipend 
 - Microsoft Excel
 - Excel formulas (COUNTIF, AVERAGE, AVERAGEIF)
 - Charts and Dashboard
+- Power BI (Dashboard and Data Visualisation)
 
 ## Project Features
 
@@ -15,6 +16,7 @@ An Excel-based data analysis project that explores internship listings, stipend 
 - Average stipend analysis
 - KPI cards and key insights
 - Dashboard visualisation
+- Interactive Power BI dashboard with KPI cards and charts
 
 ## Dataset Information
 
